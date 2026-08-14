@@ -4,19 +4,4 @@ A branded marketing dashboard for planning MetaSlider (WordPress slideshow/galle
 
 ## Launch Product
 
-```
-https://eshunburge.github.io/ramble-ventures-marketing/
-```
-
-## Project structure
-
-```
-.
-├── index.html                     # Page structure
-├── css/
-│   └── style.css                  # All styling (brand colors, layout, components)
-├── js/
-│   └── app.js                     # App logic, seed data, state, rendering
-├── .github/workflows/deploy.yml   # GitHub Actions workflow that deploys to GitHub Pages
-└── .nojekyll                      # Tells GitHub Pages not to run Jekyll on this static site
-```
+https://eshun.net/rambleventuresmarketingdemo/
